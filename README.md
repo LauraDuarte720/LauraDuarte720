@@ -36,7 +36,7 @@ Open to internship opportunities in backend development.
 
 ## Activities
 
-- Competed in a competitive programming contest in Manizales (2026).
+- Competed in the **XL Maratón Nacional de Programación ACIS/REDIS 2026** (Colombia's national competitive programming contest), Manizales.
 
 ## What I'm exploring
 
